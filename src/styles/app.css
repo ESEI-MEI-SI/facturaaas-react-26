@@ -1,0 +1,267 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.app-header__brand {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.app-header__identidad {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-header__nombre {
+  font-weight: 600;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.app-nav {
+  width: 15rem;
+  flex-shrink: 0;
+  padding: 1rem 0.75rem;
+  border-right: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+.app-nav__titulo {
+  margin: 0 0 0.5rem;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+}
+
+.app-nav__lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-nav__enlace {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  color: #1f2430;
+  text-decoration: none;
+}
+
+.app-nav__enlace:hover {
+  background-color: #f1f5f9;
+}
+
+.app-nav__enlace.activo {
+  background-color: #e0e7ff;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.app-tarjeta {
+  max-width: 32rem;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+}
+
+.app-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.app-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.app-campo__etiqueta {
+  font-weight: 600;
+}
+
+.app-campo__error {
+  color: #b91c1c;
+  font-size: 0.875rem;
+}
+
+.app-aviso {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #b45309;
+  background-color: #fffbeb;
+  color: #78350f;
+}
+
+.app-alerta {
+  margin-bottom: 1rem;
+}
+
+.app-alerta__error {
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #b91c1c;
+  background-color: #fef2f2;
+  color: #7f1d1d;
+}
+
+.app-cargando {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.app-pagina-aviso {
+  max-width: 40rem;
+}
+
+.app-pagina__cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.app-pagina__cabecera h1 {
+  margin: 0;
+}
+
+.app-filtro {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.app-filtro__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.app-filtro__acciones .p-inputtext {
+  min-width: 18rem;
+}
+
+.app-aviso-exito {
+  margin-bottom: 1rem;
+}
+
+.app-error-carga {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.app-formulario__rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.25rem;
+}
+
+.app-formulario__ancho {
+  grid-column: 1 / -1;
+}
+
+.app-formulario__acciones {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.app-tarjeta--ancha {
+  max-width: 48rem;
+}
+
+.app-admin__selector {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.app-admin__selector .p-dropdown {
+  min-width: 18rem;
+}
+
+.app-admin__acciones {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.app-admin__aviso {
+  margin-top: 0.5rem;
+  color: #64748b;
+}
+
+.app-admin__propietario {
+  margin: 0 0 1rem;
+  color: #475569;
+}
+
+.app-perfil__datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.app-perfil__etiqueta {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.app-perfil__valor {
+  display: block;
+  margin: 0.15rem 0 0;
+  margin-inline-start: 0;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.app-formulario__seccion {
+  margin: 1.25rem 0 0.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+  font-size: 1rem;
+  color: #334155;
+}
+
+.app-formulario__seccion:first-of-type {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
